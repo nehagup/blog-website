@@ -216,7 +216,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/ai-coding-tools</loc>
-    <lastmod>2025-04-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/04/ai-coding-tools.jpg</image:loc>
@@ -949,15 +949,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://keploy.io/blog/community/code-quality-with-automated-tools</loc>
-    <lastmod>2025-06-19</lastmod>
-    <priority>0.70</priority>
-    <image:image>
-      <image:loc>https://wp.keploy.io/wp-content/uploads/2025/03/How-Static-Code-Analysis-Improves-Code-Quality-Security.jpg</image:loc>
-      <image:title>Improve code quality by using static analysis tools for fewer bugs, better security, and streamlined reviews</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://keploy.io/blog/community/codium-vs-copilot-which-ai-coding-assistant-is-best-for-you</loc>
     <lastmod>2026-08-18</lastmod>
     <priority>0.70</priority>
@@ -1265,7 +1256,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/dynamic-testing-guide</loc>
-    <lastmod>2025-08-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/08/Dynamic-Testing.webp</image:loc>
@@ -2085,7 +2076,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/key-extraction-by-uprobe-attachment-on-openssl-for-ssl-inspection</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/04/ChatGPT-Image-Apr-11-2025-10_45_18-AM.png</image:loc>
@@ -3646,7 +3637,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/top-tools-for-static-analysis-in-python</loc>
-    <lastmod>2026-06-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/03/Top-Tools-for-Static-Analysis-Help-in-Your-Python-Projects.webp</image:loc>
@@ -3942,7 +3933,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/verification-vs-validation</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/12/Verification-vs-Validation-for-API-first-Software-Development.webp</image:loc>
@@ -4239,7 +4230,7 @@
   </url>
   <url>
     <loc>https://keploy.io/blog/community/what-is-code-scanning</loc>
-    <lastmod>2025-08-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.70</priority>
     <image:image>
       <image:loc>https://wp.keploy.io/wp-content/uploads/2025/08/Code-Scanning.webp</image:loc>
